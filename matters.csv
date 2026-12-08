@@ -1,0 +1,61 @@
+matter_id,matter_code,matter_name,practice_area,business_department,firm_id,risk_level,status,opened_date,closed_date,budget_usd
+1,M-1001,Zoning review,Real Estate,Finance,8,Low,Open,2024-04-24,,50000
+2,M-1002,Zoning review,Real Estate,Operations,8,High,On hold,2024-04-14,,200000
+3,M-1003,Contract dispute,Litigation,HR,1,High,Open,2024-01-31,,50000
+4,M-1004,Zoning review,Real Estate,Product,8,Medium,On hold,2025-10-27,,100000
+5,M-1005,Class action,Litigation,Finance,7,Low,On hold,2024-06-12,,50000
+6,M-1006,Policy review,Employment,Sales,3,Medium,Open,2024-04-14,,100000
+7,M-1007,Class action,Litigation,Sales,7,High,Closed,2025-04-15,2025-07-17,100000
+8,M-1008,Compliance review,Regulatory,Sales,5,Medium,On hold,2024-07-15,,25000
+9,M-1009,Vendor agreement,Corporate,IT,6,Low,Closed,2024-04-13,2024-10-02,100000
+10,M-1010,Policy review,Employment,IT,3,High,On hold,2024-08-02,,50000
+11,M-1011,Data privacy assessment,Regulatory,Product,5,High,Open,2024-09-07,,50000
+12,M-1012,Lease negotiation,Real Estate,Sales,8,Medium,Open,2024-11-28,,100000
+13,M-1013,Contract dispute,Litigation,IT,7,Medium,Closed,2024-08-04,2025-02-11,200000
+14,M-1014,M&A due diligence,Corporate,IT,6,High,Open,2024-09-28,,200000
+15,M-1015,Compliance review,Regulatory,Operations,5,Low,Closed,2025-02-12,2025-07-04,25000
+16,M-1016,Contract dispute,Litigation,IT,7,High,On hold,2024-06-05,,25000
+17,M-1017,License negotiation,Intellectual Property,Finance,4,High,Closed,2025-01-25,2025-10-21,25000
+18,M-1018,Lease negotiation,Real Estate,Finance,8,Low,Closed,2025-07-03,2026-01-23,200000
+19,M-1019,Commercial dispute,Litigation,Sales,7,High,Closed,2024-09-26,2025-01-25,50000
+20,M-1020,Corporate restructuring,Corporate,Operations,2,High,Open,2025-01-17,,100000
+21,M-1021,Trademark dispute,Intellectual Property,Finance,4,Low,Open,2024-01-20,,50000
+22,M-1022,Government inquiry,Regulatory,Product,5,High,Open,2024-03-21,,50000
+23,M-1023,Vendor agreement,Corporate,Operations,6,Low,Closed,2025-11-06,2026-02-28,50000
+24,M-1024,Property acquisition,Real Estate,Operations,8,Low,Closed,2024-11-15,2025-06-24,50000
+25,M-1025,Corporate restructuring,Corporate,Operations,2,High,Closed,2024-03-06,2024-04-15,50000
+26,M-1026,Commercial dispute,Litigation,Sales,1,Low,On hold,2024-03-13,,25000
+27,M-1027,Policy review,Employment,IT,3,Low,Closed,2024-03-13,2024-08-11,50000
+28,M-1028,Lease negotiation,Real Estate,Product,8,Low,Closed,2025-08-07,2026-05-06,25000
+29,M-1029,Class action,Litigation,Product,7,High,Closed,2025-11-05,2026-06-04,25000
+30,M-1030,Lease negotiation,Real Estate,Sales,8,High,On hold,2025-10-31,,100000
+31,M-1031,Contract dispute,Litigation,Operations,7,Low,Open,2024-09-11,,200000
+32,M-1032,M&A due diligence,Corporate,Product,2,Low,Closed,2024-10-12,2025-03-18,25000
+33,M-1033,Class action,Litigation,Product,7,Low,Open,2024-08-30,,200000
+34,M-1034,Class action,Litigation,Finance,7,Medium,Closed,2024-06-17,2024-07-18,200000
+35,M-1035,Zoning review,Real Estate,Product,8,Low,On hold,2025-07-23,,100000
+36,M-1036,Corporate restructuring,Corporate,Finance,2,Low,Closed,2024-02-29,2024-04-30,200000
+37,M-1037,Compliance review,Regulatory,Operations,5,Low,Open,2025-06-27,,25000
+38,M-1038,Compliance review,Regulatory,Product,5,High,On hold,2024-03-10,,50000
+39,M-1039,Government inquiry,Regulatory,Sales,5,High,Open,2025-08-31,,100000
+40,M-1040,Wage and hour audit,Employment,Finance,3,Medium,On hold,2024-07-28,,200000
+41,M-1041,Vendor agreement,Corporate,Product,6,Low,On hold,2025-11-18,,25000
+42,M-1042,Patent filing,Intellectual Property,Operations,4,High,Closed,2025-09-28,2025-12-18,100000
+43,M-1043,M&A due diligence,Corporate,Finance,6,Low,Open,2024-12-23,,200000
+44,M-1044,Compliance review,Regulatory,IT,5,High,Closed,2024-11-05,2025-09-01,25000
+45,M-1045,M&A due diligence,Corporate,IT,2,Medium,Open,2024-09-27,,100000
+46,M-1046,Data privacy assessment,Regulatory,HR,5,High,On hold,2024-08-03,,200000
+47,M-1047,Wage and hour audit,Employment,Product,3,Low,Open,2024-02-22,,25000
+48,M-1048,Policy review,Employment,HR,3,High,On hold,2024-05-13,,200000
+49,M-1049,Compliance review,Regulatory,IT,5,High,Open,2024-01-10,,25000
+50,M-1050,Policy review,Employment,HR,3,Medium,Closed,2025-08-19,2025-12-02,100000
+51,M-1051,Commercial dispute,Litigation,HR,1,Medium,Open,2025-01-01,,200000
+52,M-1052,Compliance review,Regulatory,HR,5,Low,Open,2024-06-07,,50000
+53,M-1053,Property acquisition,Real Estate,HR,8,Medium,Closed,2024-12-06,2025-05-12,25000
+54,M-1054,Trademark dispute,Intellectual Property,Finance,4,Low,Open,2024-08-15,,50000
+55,M-1055,Class action,Litigation,Finance,7,Low,Open,2025-11-06,,100000
+56,M-1056,Wage and hour audit,Employment,Operations,3,Low,Closed,2025-10-18,2026-06-09,25000
+57,M-1057,Wrongful termination claim,Employment,Sales,3,Medium,Closed,2024-07-01,2024-12-13,100000
+58,M-1058,Trademark dispute,Intellectual Property,Operations,4,Medium,Closed,2025-09-12,2025-12-10,25000
+59,M-1059,Zoning review,Real Estate,Operations,8,Medium,Open,2025-03-22,,200000
+60,M-1060,Commercial dispute,Litigation,Sales,7,High,Closed,2025-11-11,2026-05-20,100000
